@@ -1,4 +1,4 @@
-package logex.pamietak.main
+package logex.pamietak.presentation.main
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue

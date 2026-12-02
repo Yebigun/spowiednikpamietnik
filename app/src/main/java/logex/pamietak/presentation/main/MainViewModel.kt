@@ -1,4 +1,4 @@
-package logex.pamietak.main
+package logex.pamietak.presentation.main
 
 import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

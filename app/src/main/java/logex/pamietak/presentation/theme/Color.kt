@@ -1,4 +1,4 @@
-package logex.pamietak.ui.theme
+package logex.pamietak.presentation.main.theme
 
 import androidx.compose.ui.graphics.Color
 

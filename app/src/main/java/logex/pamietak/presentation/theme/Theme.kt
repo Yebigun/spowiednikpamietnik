@@ -1,6 +1,5 @@
-package logex.pamietak.ui.theme
+package logex.pamietak.presentation.main.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
